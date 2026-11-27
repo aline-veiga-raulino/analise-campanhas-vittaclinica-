@@ -1,0 +1,9 @@
+campanha_id,nome_campanha,canal,objetivo,especialidade,data_inicio
+CMP_001,Search_Checkup_Geral_2026,Google Search,Conversão,Check-up Geral,2026-08-01
+CMP_002,Search_Cardiologia_Urgente,Google Search,Conversão,Cardiologia,2026-08-01
+CMP_003,Search_Dermatologia_Estetica,Google Search,Conversão,Dermatologia,2026-08-10
+CMP_004,Meta_Leads_Checkup_Cardio,Meta Ads,Geração de Leads,Cardiologia,2026-08-01
+CMP_005,Meta_Remarketing_Agendamento,Meta Ads,Remarketing,Check-up Geral,2026-08-05
+CMP_006,Meta_Carrossel_Saude_Mulher,Meta Ads,Geração de Leads,Ginecologia,2026-08-15
+CMP_007,TikTok_Video_Prevencao_Jovem,TikTok Ads,Tráfego,Check-up Geral,2026-08-01
+CMP_008,TikTok_Influencer_Dermato,TikTok Ads,Tráfego,Dermatologia,2026-09-01

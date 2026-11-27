@@ -1,0 +1,9 @@
+campanha_id,nome_campanha,canal,especialidade,investimento_brl,cliques,leads,comparecimentos,tx_clique_lead_pct,cac_real_brl,receita_brl,roas
+CMP_005,Meta_Remarketing_Agendamento,Meta Ads,Check-up Geral,47677.94,27259,3311,1488,12.15,32.04,720115.8,15.1
+CMP_002,Search_Cardiologia_Urgente,Google Search,Cardiologia,102753.91,22676,3153,1960,13.9,52.43,1175163.32,11.44
+CMP_001,Search_Checkup_Geral_2026,Google Search,Check-up Geral,100790.97,22294,3083,1899,13.83,53.08,1132885.21,11.24
+CMP_003,Search_Dermatologia_Estetica,Google Search,Dermatologia,94812.67,20793,2900,1723,13.95,55.03,1031426.81,10.88
+CMP_006,Meta_Carrossel_Saude_Mulher,Meta Ads,Ginecologia,44520.74,25284,2049,890,8.1,50.02,431113.63,9.68
+CMP_004,Meta_Leads_Checkup_Cardio,Meta Ads,Cardiologia,53077.99,29997,1824,784,6.08,67.7,381794.64,7.19
+CMP_007,TikTok_Video_Prevencao_Jovem,TikTok Ads,Check-up Geral,55098.54,70035,2459,444,3.51,124.1,162836.31,2.96
+CMP_008,TikTok_Influencer_Dermato,TikTok Ads,Dermatologia,39175.84,48630,1708,312,3.51,125.56,112883.63,2.88
